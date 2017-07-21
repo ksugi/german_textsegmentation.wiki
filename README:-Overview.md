@@ -6,3 +6,4 @@ The detail is described in the paper:  __K. Sugisaki. Word and sentence segmenta
 
 NOTE: 
 * The CRF model I provide here is trained on TüBA D/Z 10 - which expected that the accuracy might be better than that in the paper. 
+
